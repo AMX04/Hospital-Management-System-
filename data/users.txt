@@ -1,0 +1,8 @@
+DU3|doctor1|doc123|DOCTOR|Dr. Sarah Johnson|555-0101
+PU8|dan|dan123|PATIENT|dan|
+DU4|doctor2|doc123|DOCTOR|Dr. Michael Chen|555-0102
+DU7|ar|aryan123|DOCTOR|aryan|
+RU2|receptionist|recep123|RECEPTIONIST|Reception Desk|555-0002
+PU6|patient1|pat123|PATIENT|John Doe|555-1001
+DU5|doctor3|doc123|DOCTOR|Dr. Emily Davis|555-0103
+AU1|admin|admin123|ADMIN|System Administrator|555-0001
